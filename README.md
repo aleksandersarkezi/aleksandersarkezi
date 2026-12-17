@@ -1,4 +1,4 @@
-## Hi, I'm Aleks
+## Hi, I'm Aleksander
 
 IT student in Murska Sobota, Slovenia, working toward DevOps and infrastructure.
 I like the part of software that happens after the code is written: getting it onto
